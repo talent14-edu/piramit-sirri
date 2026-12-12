@@ -763,17 +763,20 @@ async function treasury(){
  await travel(167,1.85)
  chest.play('Chest_Open');fx('sandik');fx('hazine')
  await tween(1.3,()=>{})
- fx('fanfar');fx('havai');fx('koro');voice('final')
+ fx('fanfar',.3,1.8);fx('havai',.2)
  const sparks=Array.from({length:70},(_,k)=>sphere(scene,0,0,0,.045,[0xffef92,0xffb247,0x4dfaea][k%3],true))
  await tween(2.1,u=>sparks.forEach((o,k)=>{
   o.position.set(4*u*Math.sin(k*13),1+(4+k%6)*u-6*u*u,-170+u*Math.cos(k)*3)
   o.scale.setScalar(1-u)
  }))
  for(const o of sparks){scene.remove(o);o.geometry.dispose();o.material.dispose()}
+ voice('final')
 }
 
 let audioOn=false,musicOn=true,soundOn=true,narration=null
 const loops=new Map(),activeFx=new Set()
+// iPhone/iPad ses düzeyini değiştirmeye izin vermez; orada kısmak yerine susturulur.
+const sabitSes=(()=>{const a=new Audio();a.volume=.5;return a.volume!==.5})()
 function beginAudio(){audioOn=true;audioButtons()}
 function audioButtons(){
  for(const [id,label,on] of [['music',t('Müzik','Music'),musicOn],['sound',t('Efekt','Effects'),soundOn]]){
@@ -787,10 +790,10 @@ $('sound').onclick=()=>{
  soundOn=!soundOn;audioButtons()
  if(!soundOn){narration?.pause();for(const a of activeFx)a.pause();activeFx.clear()}
 }
-function fx(name){
+function fx(name,vol=.35,end=Infinity){
  if(!audioOn||!soundOn)return
  const a=new Audio('assets/ses/'+name+'.mp3')
- activeFx.add(a);a.volume=.45
+ activeFx.add(a);a.volume=vol*(narration&&!narration.paused?.3:1);a.base=vol;a.end=end
  a.onended=a.onerror=()=>activeFx.delete(a)
  a.play().catch(a.onerror)
 }
@@ -814,8 +817,10 @@ function audioFrame(dt,inside,done){
  if(!audioOn)return
  const song=done||y>161?'final':!inside?'kesif':i===3||i===4?'gerilim':'gizem'
  const wanted=new Map()
- if(musicOn)wanted.set('muzik/'+song,!panel.hidden||(narration&&!narration.paused)?.075:.24)
- if(soundOn){
+ // Anlatım sürerken geri kalan her şey geri çekilir.
+ const talking=!!narration&&!narration.paused&&!narration.ended
+ if(musicOn&&!(sabitSes&&talking))wanted.set('muzik/'+song,talking?.025:!panel.hidden?.09:.18)
+ if(soundOn&&!sabitSes){
   wanted.set(inside?'ses/amb_piramit':'ses/amb_col',.12)
   if(inside&&(i!==3||lit))wanted.set('ses/ates',.06)
   if(i===4&&durum.cozulen<5)wanted.set('ses/disli_don',.12)
@@ -825,9 +830,14 @@ function audioFrame(dt,inside,done){
   loops.set(key,a);a.loop=true;a.volume=0;a.play().catch(()=>{})
  }
  for(const [key,a] of loops){
-  const v=wanted.get(key)||0
-  a.volume+=clamp(v-a.volume,-dt*.16,dt*.16)
-  if(!v&&!a.volume){a.pause();loops.delete(key)}
+  const v=(wanted.get(key)||0)*(talking&&key.startsWith('ses/')?.25:1)
+  a.volume=clamp(a.volume+clamp(v-a.volume,-dt*.9,dt*.12),0,1)
+  if(!v&&(sabitSes||!a.volume)){a.pause();loops.delete(key)}
+ }
+ for(const a of activeFx){
+  const son=clamp((a.end-a.currentTime)/.5,0,1)
+  a.volume=a.base*son*(talking?.3:1)
+  if(!son){a.pause();activeFx.delete(a)}
  }
 }
 </script></body></html>
