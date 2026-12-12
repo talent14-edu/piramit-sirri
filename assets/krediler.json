@@ -1,0 +1,599 @@
+{
+ "modeller": [
+  {
+   "ad": "asli",
+   "baslik": "Animated Woman",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/qJ2gsTUBHL",
+   "ucgen": 3410,
+   "animasyonlar": [
+    "CharacterArmature|Death",
+    "CharacterArmature|Gun_Shoot",
+    "CharacterArmature|HitRecieve",
+    "CharacterArmature|HitRecieve_2",
+    "CharacterArmature|Idle",
+    "CharacterArmature|Idle_Gun",
+    "CharacterArmature|Idle_Gun_Pointing",
+    "CharacterArmature|Idle_Gun_Shoot",
+    "CharacterArmature|Idle_Neutral",
+    "CharacterArmature|Idle_Sword",
+    "CharacterArmature|Interact",
+    "CharacterArmature|Kick_Left",
+    "CharacterArmature|Kick_Right",
+    "CharacterArmature|Punch_Left",
+    "CharacterArmature|Punch_Right",
+    "CharacterArmature|Roll",
+    "CharacterArmature|Run",
+    "CharacterArmature|Run_Back",
+    "CharacterArmature|Run_Left",
+    "CharacterArmature|Run_Right",
+    "CharacterArmature|Run_Shoot",
+    "CharacterArmature|Sword_Slash",
+    "CharacterArmature|Walk",
+    "CharacterArmature|Wave"
+   ]
+  },
+  {
+   "ad": "kedi_heykel",
+   "baslik": "Cat",
+   "yazar": "J-Toastie",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/DJ9rpAhrh3",
+   "ucgen": 1856,
+   "animasyonlar": [
+    "Cat.001|IdleCat"
+   ]
+  },
+  {
+   "ad": "kedi",
+   "baslik": "Cat",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/qKICY6xla2",
+   "ucgen": 2448,
+   "animasyonlar": [
+    "AnimalArmature|AnimalArmature|AnimalArmature|Death",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Headbutt",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Idle",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Idle_Eating",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Jump_Loop",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Jump_Start",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Run",
+    "AnimalArmature|AnimalArmature|AnimalArmature|Walk"
+   ]
+  },
+  {
+   "ad": "anubis",
+   "baslik": "Anubis Statue",
+   "yazar": "Zach Miller",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/9iPeQxL30oq",
+   "ucgen": 1981,
+   "animasyonlar": []
+  },
+  {
+   "ad": "piramit",
+   "baslik": "Pyramid",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/7Df4CP5wicB",
+   "ucgen": 192,
+   "animasyonlar": []
+  },
+  {
+   "ad": "piramit_basamak",
+   "baslik": "Step Pyramid",
+   "yazar": "Jarlan Perez",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/5fksyItujX1",
+   "ucgen": 352,
+   "animasyonlar": []
+  },
+  {
+   "ad": "lahit",
+   "baslik": "Coffin",
+   "yazar": "Kay Lousberg",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/WqqeFNrp0e",
+   "ucgen": 316,
+   "animasyonlar": []
+  },
+  {
+   "ad": "disli",
+   "baslik": "Gear",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/cMM3raHMCug",
+   "ucgen": 880,
+   "animasyonlar": []
+  },
+  {
+   "ad": "disli2",
+   "baslik": "Gear",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/0icYC-GPiro",
+   "ucgen": 1736,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kol",
+   "baslik": "Lever",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/guR2QhKFLT",
+   "ucgen": 328,
+   "animasyonlar": []
+  },
+  {
+   "ad": "mesale",
+   "baslik": "Torch",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/Gq38E7hFZw",
+   "ucgen": 386,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kazan",
+   "baslik": "Cauldron",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/QaWJOPa6Gt",
+   "ucgen": 1238,
+   "animasyonlar": []
+  },
+  {
+   "ad": "sutun",
+   "baslik": "Column",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/wLubNpOTX4",
+   "ucgen": 548,
+   "animasyonlar": []
+  },
+  {
+   "ad": "duvar",
+   "baslik": "Wall Modular",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/itasw0GWNf",
+   "ucgen": 1670,
+   "animasyonlar": []
+  },
+  {
+   "ad": "duvar2",
+   "baslik": "Wall",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/CkF171SeTV",
+   "ucgen": 1296,
+   "animasyonlar": []
+  },
+  {
+   "ad": "cit",
+   "baslik": "Stone Wall",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/tdeAOh3LQV",
+   "ucgen": 216,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kemer_kapi",
+   "baslik": "Doors Round Arch",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/Gm5vVgSi2H",
+   "ucgen": 2184,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kapi_kemer",
+   "baslik": "Arch Gate",
+   "yazar": "Kay Lousberg",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/fdpw2itXb8",
+   "ucgen": 868,
+   "animasyonlar": []
+  },
+  {
+   "ad": "hazine",
+   "baslik": "Chest with Gold",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/haqf9qoiOG",
+   "ucgen": 22512,
+   "animasyonlar": []
+  },
+  {
+   "ad": "sandik",
+   "baslik": "Chest",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/eEcIqgJzJ1",
+   "ucgen": 7406,
+   "animasyonlar": [
+    "Chest_Close",
+    "Chest_Open",
+    "Chest_Armature|Chest_Close",
+    "Chest_Armature|Chest_Open"
+   ]
+  },
+  {
+   "ad": "sikke",
+   "baslik": "Coin",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/7IrL01B97W",
+   "ucgen": 396,
+   "animasyonlar": []
+  },
+  {
+   "ad": "sikke_yigin",
+   "baslik": "Coin Piles",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/9OWkKczINo",
+   "ucgen": 3220,
+   "animasyonlar": []
+  },
+  {
+   "ad": "diken",
+   "baslik": "Spike Platform",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/vBafePBZaf",
+   "ucgen": 502,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kaide",
+   "baslik": "Pedestal",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/VE1kTjVgJf",
+   "ucgen": 1844,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kartal",
+   "baslik": "Hawk Lp Rigged",
+   "yazar": "Sherkiz",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/RkN6MEbP6g",
+   "ucgen": 9956,
+   "animasyonlar": [
+    "metarig|Fly"
+   ]
+  },
+  {
+   "ad": "deve",
+   "baslik": "Camel",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/7XeLogrxLad",
+   "ucgen": 822,
+   "animasyonlar": []
+  },
+  {
+   "ad": "palmiye",
+   "baslik": "Palm Tree",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/A6cKJYFsIb",
+   "ucgen": 3134,
+   "animasyonlar": []
+  },
+  {
+   "ad": "amfora",
+   "baslik": "Amphora",
+   "yazar": "Bruno Oliveira",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/7Q8MkXjALbL",
+   "ucgen": 448,
+   "animasyonlar": []
+  },
+  {
+   "ad": "vazo",
+   "baslik": "Tall Vase",
+   "yazar": "Jarlan Perez",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/52xZtzRG244",
+   "ucgen": 420,
+   "animasyonlar": []
+  },
+  {
+   "ad": "fener",
+   "baslik": "Lantern",
+   "yazar": "Kay Lousberg",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/CtHBJ1ufeW",
+   "ucgen": 264,
+   "animasyonlar": []
+  },
+  {
+   "ad": "tac",
+   "baslik": "Crown",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/0seQ0mn72s5",
+   "ucgen": 3120,
+   "animasyonlar": []
+  },
+  {
+   "ad": "bocek",
+   "baslik": "Beetle",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/4yufxgZ1QQ2",
+   "ucgen": 904,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kayik",
+   "baslik": "Rowboat",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/adoP7kR7S17",
+   "ucgen": 1030,
+   "animasyonlar": []
+  },
+  {
+   "ad": "nilufer",
+   "baslik": "Water lilies",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/birD7XV2A44",
+   "ucgen": 816,
+   "animasyonlar": []
+  },
+  {
+   "ad": "saz",
+   "baslik": "Cattail",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/9vCk81sIPve",
+   "ucgen": 473,
+   "animasyonlar": []
+  },
+  {
+   "ad": "kalp",
+   "baslik": "Pickup Heart",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/Zj4GUkxCG9",
+   "ucgen": 784,
+   "animasyonlar": []
+  },
+  {
+   "ad": "ampul",
+   "baslik": "Light bulb",
+   "yazar": "reelpersen",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/kDo0SbQW9Y",
+   "ucgen": 124,
+   "animasyonlar": []
+  },
+  {
+   "ad": "tuy",
+   "baslik": "Feather",
+   "yazar": "Poly by Google",
+   "lisans": "CC-BY 3.0",
+   "url": "https://poly.pizza/m/5V3M_9IlkC_",
+   "ucgen": 360,
+   "animasyonlar": []
+  },
+  {
+   "ad": "papirus",
+   "baslik": "Parchment",
+   "yazar": "Quaternius",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/IrjGNYRB3f",
+   "ucgen": 592,
+   "animasyonlar": []
+  },
+  {
+   "ad": "tabela",
+   "baslik": "Wooden Sign",
+   "yazar": "iPoly3D",
+   "lisans": "CC0 1.0",
+   "url": "https://poly.pizza/m/mxyDWLsKer",
+   "ucgen": 298,
+   "animasyonlar": []
+  }
+ ],
+ "sesler": [
+  {
+   "dosya": "dogru.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "yanlis.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "tik.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "gecis.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "kristal.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "kapi.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "tas_kapi.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "ates.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "ates_yak.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "sandik.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "parsomen.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "kazan.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "koro.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "fener.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "isik.mp3",
+   "kaynak": "yanki-vadisi (Mixkit Free License)"
+  },
+  {
+   "dosya": "kedi_miyav.mp3",
+   "baslik": "Sweet kitty meow",
+   "sayfa": "https://mixkit.co/free-sound-effects/cat/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "kartal.mp3",
+   "baslik": "hawk-call-squawk-mixkit-1277",
+   "sayfa": null,
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "amb_col.mp3",
+   "baslik": "desert-ambience-mixkit-2495",
+   "sayfa": null,
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "amb_piramit.mp3",
+   "baslik": "Deep cinematic wind hum",
+   "sayfa": "https://mixkit.co/free-sound-effects/cinematic/",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "disli_don.mp3",
+   "baslik": "Mechanical twist tool",
+   "sayfa": "https://mixkit.co/free-sound-effects/mechanical/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "disli_dur.mp3",
+   "baslik": "Mechanical tool click",
+   "sayfa": "https://mixkit.co/free-sound-effects/mechanical/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "lamba.mp3",
+   "baslik": "On or off light switch tap",
+   "sayfa": "https://mixkit.co/free-sound-effects/switch/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "zipla.mp3",
+   "baslik": "Player jumping in a video game",
+   "sayfa": "https://mixkit.co/free-sound-effects/jump/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "madalya.mp3",
+   "baslik": "Gold coin prize",
+   "sayfa": "https://mixkit.co/free-sound-effects/coin/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "madalya_yerlesti.mp3",
+   "baslik": "Winning a coin, video game",
+   "sayfa": "https://mixkit.co/free-sound-effects/coin/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "tas_surgu.mp3",
+   "baslik": "Magical stone slide",
+   "sayfa": "https://mixkit.co/free-sound-effects/magic/",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "agir_kapi.mp3",
+   "baslik": "Heavy sliding door",
+   "sayfa": "https://mixkit.co/free-sound-effects/door/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "kalp.mp3",
+   "baslik": "Cinematic heartbeat ambience",
+   "sayfa": "https://mixkit.co/free-sound-effects/cinematic/",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "havai.mp3",
+   "baslik": "Fireworks bang in sky",
+   "sayfa": "https://mixkit.co/free-sound-effects/fireworks/?page=2",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "hazine.mp3",
+   "baslik": "Video game treasure",
+   "sayfa": "https://mixkit.co/free-sound-effects/game/",
+   "lisans": "Mixkit Sound Effects Free License"
+  },
+  {
+   "dosya": "fanfar.mp3",
+   "baslik": "medieval-show-fanfare-announcement-mixkit-226",
+   "sayfa": null,
+   "lisans": "Mixkit Sound Effects Free License"
+  }
+ ],
+ "muzik": [
+  {
+   "dosya": "kesif.mp3",
+   "baslik": "Egypt Expedition - PhrygDom",
+   "yazar": "Royalty-free Music - Pixabay",
+   "sayfa": "SamuelFJohanns",
+   "lisans": "Pixabay Content License",
+   "sure": 48.039
+  },
+  {
+   "dosya": "gizem.mp3",
+   "baslik": "Egypt Expedition - a mysterious Discovery",
+   "yazar": "Royalty-free Music - Pixabay",
+   "sayfa": "SamuelFJohanns",
+   "lisans": "Pixabay Content License",
+   "sure": 41.169
+  },
+  {
+   "dosya": "gerilim.mp3",
+   "baslik": "Egypt Expedition - threatful shadows",
+   "yazar": "Royalty-free Music - Pixabay",
+   "sayfa": "SamuelFJohanns",
+   "lisans": "Pixabay Content License",
+   "sure": 72.098
+  },
+  {
+   "dosya": "final.mp3",
+   "baslik": "Epic Egypt",
+   "yazar": "Royalty-free Music - Pixabay",
+   "sayfa": "Echobrainz",
+   "lisans": "Pixabay Content License",
+   "sure": 74.344
+  }
+ ]
+}
