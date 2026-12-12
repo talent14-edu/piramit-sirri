@@ -593,7 +593,7 @@ function resetWorld(){
  for(let k=0;k<5;k++)for(const n of ['tile','bug'])nodes[n+k].material.emissive.set(0)
  for(const o of [...coins,...eyes])o.visible=false
  for(const o of stones)o.material.emissive.set(0)
- nodes.boat.position.z=31;nodes.king.position.y=.65
+ nodes.boat.position.z=31.5;nodes.king.position.y=.65
  nodes.bulb.material.emissive.set(0)
  chest.reset();sign.visible=nodes.sign.visible=true
  rise=balanced=lit=flight=daylight=boatHeight=jump=yaw=x=i=0;y=-58;angle=Math.PI;cinematic=''
@@ -614,8 +614,9 @@ function update(dt){
  const action=cinematic||(moving?(auto?'Run':'Walk'):menuMode?'Wave':'Idle')
  girl.play(action)
  cat.play(jump>0?'Jump_Loop':moving||cinematic==='Run'?'Run':'Idle')
- girl.position.set(x-.35,jump+boatHeight,-y)
- cat.position.set(x+.54,jump+boatHeight,-y+.08)
+ const aboard=boatHeight/.323
+ girl.position.set(x-.35+.17*aboard,jump+boatHeight,-y+.41*aboard)
+ cat.position.set(x+.54-.30*aboard,jump+boatHeight,-y+.08-.26*aboard)
  girl.rotation.y=menuMode?0:angle
  cat.rotation.y=dark||menuMode?0:angle
  for(const [k,o] of [girl,cat].entries()){
@@ -690,11 +691,11 @@ async function unlock(){
  fx('gecis')
  cinematic='Interact'
  if(i===0){
-  await tween(1.5,u=>nodes.boat.position.z=31+17.4*smooth(u))
+  await tween(1.5,u=>nodes.boat.position.z=31.5+16.9*smooth(u))
   cinematic='Idle'
-  await tween(.48,u=>{y=-51+2.6*u;boatHeight=.31*u;jump=Math.sin(u*Math.PI)})
-  await tween(2.5,u=>{y=-48.4+17.4*smooth(u);nodes.boat.position.z=-y})
-  await tween(.55,u=>{y=-31+2*u;boatHeight=.31*(1-u);jump=Math.sin(u*Math.PI)})
+  await tween(.48,u=>{y=-51+2.6*u;boatHeight=.323*u;jump=Math.sin(u*Math.PI)})
+  await tween(2.5,u=>{y=-48.4+16.9*smooth(u);nodes.boat.position.z=-y})
+  await tween(.55,u=>{y=-31.5+2.5*u;boatHeight=.323*(1-u);jump=Math.sin(u*Math.PI)})
  }else if(i===9){
   fx('isik')
   await tween(.8,u=>{nodes.sign.position.y=-3*u;sign.position.y=1.85-3*u})
