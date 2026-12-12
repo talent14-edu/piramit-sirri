@@ -101,7 +101,7 @@ const lines=[
  {"name": "d04", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Burası çok karanlık. Kediler görebilir ama insanlar göremez. Hemen lambayı elle!"},
  {"name": "d05", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Dişlilerin üstünden atlamalıyız, ama bu çok tehlikeli. Soruyu çöz, dişliler dursun."},
  {"name": "d06", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Anubis'in terazisi bu. Doğru cevap dengeyi sağlar."},
- {"name": "d07", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Bokböcekleri uyuyor. Onları doğru cevap uyandırır."},
+ {"name": "d07", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Böcekler uyuyor. Onları doğru cevap uyandırır."},
  {"name": "d08_asli", "voice": "tr-TR-Chirp3-HD-Aoede", "text": "Bu, piramitteki son oda!"},
  {"name": "d08", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Hadi kapıya git. Açmak için bir sorumuz daha var."},
  {"name": "d09", "voice": "tr-TR-Chirp3-HD-Leda", "text": "Çıktık! Ama daha tam dışarıda değiliz. Çitleri geçmek için kartalın bilmecesini çözmeliyiz."},
@@ -157,8 +157,8 @@ function shuffle(){
   return {...q,c:order.map(k=>q.c[k]),d:order.indexOf(q.d)}
  })
 }
-const names=t("Nil Kıyısı|Piramit Kapısı|Kraliyet Odası|Karanlık Oda|Dişli Geçidi|Anubis'in Terazisi|Bokböceği Koridoru|Son Oda Kapısı|Bahçe ve Kartal|Eski Tabela|Madalya Kapısı","Nile River|Pyramid Gate|Royal Chamber|Dark Room|Gear Passage|Scales of Anubis|Scarab Hall|Last Door|Eagle Garden|Old Sign|Medal Gate").split('|')
-const english=['Answer to call the boat across the Nile!','I can see in the dark. There is writing on the gate!','Touch the king in the royal chamber.','It is dark. Touch the lamp now!','Stop the gears so we can jump across!','Balance the scales of Anubis.','Wake the sleeping scarabs.','Aslı says this is the last room. Head to the door!','Solve the eagle’s riddle to leave the garden.','Read the old sign to win the prize.','Place your medals on the door.']
+const names=t("Nil Kıyısı|Piramit Kapısı|Kraliyet Odası|Karanlık Oda|Dişli Geçidi|Anubis'in Terazisi|Böcek Koridoru|Son Oda Kapısı|Bahçe ve Kartal|Eski Tabela|Madalya Kapısı","Nile River|Pyramid Gate|Royal Chamber|Dark Room|Gear Passage|Scales of Anubis|Insect Corridor|Last Door|Eagle Garden|Old Sign|Medal Gate").split('|')
+const english=['Answer to call the boat across the Nile!','I can see in the dark. There is writing on the gate!','Touch the king in the royal chamber.','It is dark. Touch the lamp now!','Stop the gears so we can jump across!','Balance the scales of Anubis.','Wake the sleeping insects.','Aslı says this is the last room. Head to the door!','Solve the eagle’s riddle to leave the garden.','Read the old sign to win the prize.','Place your medals on the door.']
 const dialogue=Object.fromEntries(lines.map(x=>[x.name,x.text]))
 const intro=i=>en?english[i]:i===10?dialogue.kapi:i===9?dialogue.d10_kedi+' Aslı: '+dialogue.d10_asli:(i===7?'Aslı: '+dialogue.d08_asli+' 🐱 ':'')+dialogue['d0'+(i+1)]
 const btn=(id,label,cls='')=>'<button class="'+cls+'" id="'+id+'">'+label+'</button>'
@@ -459,10 +459,24 @@ function actor(g,name,size){
    if(colors[m.name])m.color.set(colors[m.name])
   }
   if(name==='kedi'){
+   // Cat.glb uses one atlas swatch per face. Keep the original skinned eyes and nose.
+   const geo=o.geometry,uv=geo.attributes.uv,body=[],eyes=[],nose=[]
+   for(let k=0;k<geo.index.count;k+=3){
+    const a=geo.index.getX(k),u=uv.getX(a)
+    const dst=Math.abs(u-.59351)<.001?eyes:Math.abs(u-.53076)<.001?nose:body
+    dst.push(a,geo.index.getX(k+1),geo.index.getX(k+2))
+   }
+   geo.clearGroups()
+   geo.setIndex(body.concat(eyes,nose))
+   geo.addGroup(0,body.length,0)
+   geo.addGroup(body.length,eyes.length,1)
+   geo.addGroup(body.length+eyes.length,nose.length,2)
+   root.eyeMaterial=new T.MeshStandardMaterial({color:0x201507,roughness:.23})
+   o.material=[m,root.eyeMaterial,new T.MeshStandardMaterial({color:0xd46b65})]
    m.map=null;m.color.set(0xe5ac64)
    m.onBeforeCompile=shader=>{
     shader.vertexShader='varying vec3 coat;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\ncoat=position;')
-    shader.fragmentShader='varying vec3 coat;\n'+shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\ndiffuseColor.rgb*=mix(1.,.36,smoothstep(.72,.81,sin(coat.z*'+(40/(o.geometry.boundingBox.max.z-o.geometry.boundingBox.min.z)).toFixed(5)+'+coat.y*3.)));')
+    shader.fragmentShader='varying vec3 coat;\n'+shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\ndiffuseColor.rgb*=mix(1.,.36,smoothstep(.72,.81,sin(coat.y*1800.+coat.z*300.)));')
    }
   }
  })
@@ -485,7 +499,6 @@ function actor(g,name,size){
    }
   }else{
    for(let s of [-1,1]){
-    sphere(group,s*.065,.06,.155,.047,0xbfff65,true)
     const ribbon=sphere(group,s*.064,-.044,-.08,.064,0xc4452d)
     ribbon.scale.set(1.15,.74,.5);ribbon.rotation.z=s*.42
    }
@@ -618,7 +631,8 @@ function update(dt){
  girl.position.set(x-.35+.17*aboard,jump+boatHeight,-y+.41*aboard)
  cat.position.set(x+.54-.30*aboard,jump+boatHeight,-y+.08-.26*aboard)
  girl.rotation.y=menuMode?0:angle
- cat.rotation.y=dark||menuMode?0:angle
+ cat.rotation.y=dark||menuMode?Math.atan2(camera.position.x-cat.position.x,camera.position.z-cat.position.z):angle
+ cat.eyeMaterial.emissive.set(dark?0xbfff65:0)
  for(const [k,o] of [girl,cat].entries()){
   shadows[k].position.set(o.position.x,.06,o.position.z)
   shadows[k].visible=!dark&&!boatHeight&&!jump
@@ -784,7 +798,8 @@ document.addEventListener('click',e=>{if(e.target.closest('button'))fx('tik')},t
 function voice(...names){
  if(!audioOn||!soundOn||en||!names.length)return
  narration?.pause()
- const a=narration=new Audio('assets/vo/'+names.shift()+'.mp3')
+ const line=names.shift()
+ const a=narration=new Audio('assets/vo/'+line+'.mp3'+(line==='d07'?'?v=2':''))
  a.onended=()=>{if(a===narration)voice(...names)}
  a.play().catch(()=>{})
 }
